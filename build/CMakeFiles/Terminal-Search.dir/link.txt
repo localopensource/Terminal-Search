@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/Terminal-Search.dir/link.d "CMakeFiles/Terminal-Search.dir/main.cpp.o" -o Terminal-Search
