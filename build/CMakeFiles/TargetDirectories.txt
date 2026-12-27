@@ -1,3 +1,0 @@
-/home/dell/projects/Terminal-Search/build/CMakeFiles/Terminal-Search.dir
-/home/dell/projects/Terminal-Search/build/CMakeFiles/edit_cache.dir
-/home/dell/projects/Terminal-Search/build/CMakeFiles/rebuild_cache.dir
