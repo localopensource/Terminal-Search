@@ -10,7 +10,7 @@ bool has_suffix(const std::string &str, const std::string &suffix)
 
 int main(){
   std::string file_name;
-  std::cout<<"Enter the file name: ";
+  std::cout<<"Enter the file name, or a folder name ending with '/': ";
   std::getline(std::cin, file_name);
   if(has_suffix(file_name, "/")){
     std::cout<<"\n "<<"Folder: {"<<file_name<<"} Found"<<std::endl;
